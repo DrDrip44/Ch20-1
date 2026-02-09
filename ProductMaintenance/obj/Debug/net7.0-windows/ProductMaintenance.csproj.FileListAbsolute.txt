@@ -1,0 +1,17 @@
+C:\Users\dtharp1s\Downloads\C#\BookApps-20250819T190704Z-1-001\ExStarts-20250819T190711Z-1-001\ExStarts\ch20\ProductMaintenance\ProductMaintenance\bin\Debug\net7.0-windows\ProductMaintenance.exe
+C:\Users\dtharp1s\Downloads\C#\BookApps-20250819T190704Z-1-001\ExStarts-20250819T190711Z-1-001\ExStarts\ch20\ProductMaintenance\ProductMaintenance\bin\Debug\net7.0-windows\ProductMaintenance.deps.json
+C:\Users\dtharp1s\Downloads\C#\BookApps-20250819T190704Z-1-001\ExStarts-20250819T190711Z-1-001\ExStarts\ch20\ProductMaintenance\ProductMaintenance\bin\Debug\net7.0-windows\ProductMaintenance.runtimeconfig.json
+C:\Users\dtharp1s\Downloads\C#\BookApps-20250819T190704Z-1-001\ExStarts-20250819T190711Z-1-001\ExStarts\ch20\ProductMaintenance\ProductMaintenance\bin\Debug\net7.0-windows\ProductMaintenance.dll
+C:\Users\dtharp1s\Downloads\C#\BookApps-20250819T190704Z-1-001\ExStarts-20250819T190711Z-1-001\ExStarts\ch20\ProductMaintenance\ProductMaintenance\bin\Debug\net7.0-windows\ProductMaintenance.pdb
+C:\Users\dtharp1s\Downloads\C#\BookApps-20250819T190704Z-1-001\ExStarts-20250819T190711Z-1-001\ExStarts\ch20\ProductMaintenance\ProductMaintenance\obj\Debug\net7.0-windows\ProductMaintenance.frmAddModify.resources
+C:\Users\dtharp1s\Downloads\C#\BookApps-20250819T190704Z-1-001\ExStarts-20250819T190711Z-1-001\ExStarts\ch20\ProductMaintenance\ProductMaintenance\obj\Debug\net7.0-windows\ProductMaintenance.frmProductMaintenance.resources
+C:\Users\dtharp1s\Downloads\C#\BookApps-20250819T190704Z-1-001\ExStarts-20250819T190711Z-1-001\ExStarts\ch20\ProductMaintenance\ProductMaintenance\obj\Debug\net7.0-windows\ProductMaintenance.csproj.GenerateResource.cache
+C:\Users\dtharp1s\Downloads\C#\BookApps-20250819T190704Z-1-001\ExStarts-20250819T190711Z-1-001\ExStarts\ch20\ProductMaintenance\ProductMaintenance\obj\Debug\net7.0-windows\ProductMaintenance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dtharp1s\Downloads\C#\BookApps-20250819T190704Z-1-001\ExStarts-20250819T190711Z-1-001\ExStarts\ch20\ProductMaintenance\ProductMaintenance\obj\Debug\net7.0-windows\ProductMaintenance.AssemblyInfoInputs.cache
+C:\Users\dtharp1s\Downloads\C#\BookApps-20250819T190704Z-1-001\ExStarts-20250819T190711Z-1-001\ExStarts\ch20\ProductMaintenance\ProductMaintenance\obj\Debug\net7.0-windows\ProductMaintenance.AssemblyInfo.cs
+C:\Users\dtharp1s\Downloads\C#\BookApps-20250819T190704Z-1-001\ExStarts-20250819T190711Z-1-001\ExStarts\ch20\ProductMaintenance\ProductMaintenance\obj\Debug\net7.0-windows\ProductMaintenance.csproj.CoreCompileInputs.cache
+C:\Users\dtharp1s\Downloads\C#\BookApps-20250819T190704Z-1-001\ExStarts-20250819T190711Z-1-001\ExStarts\ch20\ProductMaintenance\ProductMaintenance\obj\Debug\net7.0-windows\ProductMaintenance.dll
+C:\Users\dtharp1s\Downloads\C#\BookApps-20250819T190704Z-1-001\ExStarts-20250819T190711Z-1-001\ExStarts\ch20\ProductMaintenance\ProductMaintenance\obj\Debug\net7.0-windows\refint\ProductMaintenance.dll
+C:\Users\dtharp1s\Downloads\C#\BookApps-20250819T190704Z-1-001\ExStarts-20250819T190711Z-1-001\ExStarts\ch20\ProductMaintenance\ProductMaintenance\obj\Debug\net7.0-windows\ProductMaintenance.pdb
+C:\Users\dtharp1s\Downloads\C#\BookApps-20250819T190704Z-1-001\ExStarts-20250819T190711Z-1-001\ExStarts\ch20\ProductMaintenance\ProductMaintenance\obj\Debug\net7.0-windows\ProductMaintenance.genruntimeconfig.cache
+C:\Users\dtharp1s\Downloads\C#\BookApps-20250819T190704Z-1-001\ExStarts-20250819T190711Z-1-001\ExStarts\ch20\ProductMaintenance\ProductMaintenance\obj\Debug\net7.0-windows\ref\ProductMaintenance.dll
